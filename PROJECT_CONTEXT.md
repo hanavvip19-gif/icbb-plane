@@ -45,3 +45,17 @@ source verification result.
 - Root `AGENTS.md` is a preserved vendor adapter, not a V2 symlink.
 - The live upstream `preview` branch may advance beyond the fork baseline;
   update `last_synced_sha` only after a reviewed and verified sync.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs for this repo live as GitHub issues. Use the `gh` CLI for all operations. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the default canonical labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context layout: `CONTEXT.md` and `docs/adr/` at the repo root; create these lazily when the domain is resolved. See `docs/agents/domain.md`.
